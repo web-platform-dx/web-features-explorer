@@ -27,6 +27,9 @@
   "api.HTMLScriptElement.referrerPolicy.no-referrer-when-downgrade",
   "api.HTMLScriptElement.referrerPolicy.origin-when-cross-origin",
   "api.HTMLScriptElement.referrerPolicy.unsafe-url",
+  "api.SVGFEImageElement.referrerPolicy",
+  "api.SVGImageElement.referrerPolicy",
+  "api.SVGScriptElement.referrerPolicy",
   "html.elements.a.referrerpolicy",
   "html.elements.a.referrerpolicy.no-referrer-when-downgrade",
   "html.elements.a.referrerpolicy.origin-when-cross-origin",
@@ -58,10 +61,19 @@
   "http.headers.Referrer-Policy.same-origin",
   "http.headers.Referrer-Policy.strict-origin",
   "http.headers.Referrer-Policy.strict-origin-when-cross-origin",
-  "http.headers.Referrer-Policy.unsafe-url"
+  "http.headers.Referrer-Policy.unsafe-url",
+  "svg.elements.feImage.referrerpolicy",
+  "svg.elements.image.referrerpolicy",
+  "svg.elements.image.referrerpolicy.no-referrer-when-downgrade",
+  "svg.elements.image.referrerpolicy.origin-when-cross-origin",
+  "svg.elements.image.referrerpolicy.unsafe-url",
+  "svg.elements.script.referrerpolicy",
+  "svg.elements.script.referrerpolicy.no-referrer-when-downgrade",
+  "svg.elements.script.referrerpolicy.origin-when-cross-origin",
+  "svg.elements.script.referrerpolicy.unsafe-url"
  ],
- "description": "The Referrer-Policy HTTP header and referrerpolicy HTML attributes control whether requests have the Referer header and what information the header contains.",
- "description_html": "The <code>Referrer-Policy</code> HTTP header and <code>referrerpolicy</code> HTML attributes control whether requests have the <code>Referer</code> header and what information the header contains.",
+ "description": "The Referrer-Policy HTTP response header and referrerpolicy HTML attributes control whether requests have the Referer header and what information the header contains.",
+ "description_html": "The <code>Referrer-Policy</code> HTTP response header and <code>referrerpolicy</code> HTML attributes control whether requests have the <code>Referer</code> header and what information the header contains.",
  "kind": "feature",
  "name": "Referrer policy",
  "spec": [
@@ -334,6 +346,27 @@
      "edge": "79",
      "safari": "14",
      "safari_ios": "14"
+    }
+   },
+   "api.SVGFEImageElement.referrerPolicy": {
+    "baseline": false,
+    "support": {
+     "firefox": "161",
+     "firefox_android": "161"
+    }
+   },
+   "api.SVGImageElement.referrerPolicy": {
+    "baseline": false,
+    "support": {
+     "firefox": "161",
+     "firefox_android": "161"
+    }
+   },
+   "api.SVGScriptElement.referrerPolicy": {
+    "baseline": false,
+    "support": {
+     "firefox": "161",
+     "firefox_android": "161"
     }
    },
    "html.elements.a.referrerpolicy": {
@@ -657,6 +690,66 @@
      "chrome_android": "56",
      "edge": "79"
     }
+   },
+   "svg.elements.feImage.referrerpolicy": {
+    "baseline": false,
+    "support": {
+     "firefox": "161",
+     "firefox_android": "161"
+    }
+   },
+   "svg.elements.image.referrerpolicy": {
+    "baseline": false,
+    "support": {
+     "chrome": "113",
+     "chrome_android": "113",
+     "edge": "113",
+     "firefox": "161",
+     "firefox_android": "161"
+    }
+   },
+   "svg.elements.image.referrerpolicy.no-referrer-when-downgrade": {
+    "baseline": false,
+    "support": {
+     "chrome": "113",
+     "chrome_android": "113",
+     "edge": "113"
+    }
+   },
+   "svg.elements.image.referrerpolicy.origin-when-cross-origin": {
+    "baseline": false,
+    "support": {
+     "chrome": "113",
+     "chrome_android": "113",
+     "edge": "113"
+    }
+   },
+   "svg.elements.image.referrerpolicy.unsafe-url": {
+    "baseline": false,
+    "support": {
+     "chrome": "113",
+     "chrome_android": "113",
+     "edge": "113"
+    }
+   },
+   "svg.elements.script.referrerpolicy": {
+    "baseline": false,
+    "support": {
+     "firefox": "161",
+     "firefox_android": "161"
+    }
+   },
+   "svg.elements.script.referrerpolicy.no-referrer-when-downgrade": {
+    "baseline": false,
+    "support": {}
+   },
+   "svg.elements.script.referrerpolicy.origin-when-cross-origin": {
+    "baseline": false,
+    "support": {}
+   },
+   "svg.elements.script.referrerpolicy.unsafe-url": {
+    "baseline": false,
+    "support": {}
    }
   },
   "support": {
@@ -732,7 +825,7 @@
  "hasNegativeStandardPosition": false,
  "stateOfSurveys": [],
  "chromeUseCounters": {
-  "percentageOfPageLoad": 0.40464594,
+  "percentageOfPageLoad": 0.41183497,
   "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/260"
  },
  "interop": [],

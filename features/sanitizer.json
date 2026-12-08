@@ -13,6 +13,7 @@
   "api.Sanitizer.replaceElementWithChildren",
   "api.Sanitizer.setComments",
   "api.Sanitizer.setDataAttributes",
+  "api.Sanitizer.setJavascriptURLs",
   "api.ShadowRoot.setHTML"
  ],
  "description": "The Sanitizer API customizes the sanitization of HTML parsed and inserted into the DOM in a way that can prevent cross-site scripting attacks. You can use it with DOM APIs that accept a sanitizer option, such as parseHTML() or setHTML().",
@@ -155,6 +156,13 @@
      "firefox_android": "148"
     }
    },
+   "api.Sanitizer.setJavascriptURLs": {
+    "baseline": false,
+    "support": {
+     "firefox": "158",
+     "firefox_android": "158"
+    }
+   },
    "api.ShadowRoot.setHTML": {
     "baseline": false,
     "support": {
@@ -167,11 +175,8 @@
    }
   },
   "support": {
-   "chrome": "146",
-   "chrome_android": "146",
-   "edge": "146",
-   "firefox": "148",
-   "firefox_android": "148"
+   "firefox": "158",
+   "firefox_android": "158"
   }
  },
  "id": "sanitizer",
@@ -380,8 +385,5 @@
   }
  ],
  "baselineLowDateAsObject": null,
- "baselineHighDateAsObject": null,
- "blockedOn": "Safari",
- "blockedSince": "March 2026",
- "monthsBlocked": 9
+ "baselineHighDateAsObject": null
 }

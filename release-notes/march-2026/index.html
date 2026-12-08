@@ -1827,12 +1827,12 @@
           
             <li>
               <strong><a href="/web-features-explorer/features/reporting/">Reporting API</a></strong>:
-              The <code>Reporting-Endpoints</code> HTTP header and <code>ReportingObserver()</code> API send selected reports, such as Content Security Policy (CSP) violation reports or crash reports, to a nominated URL or callback function.
+              The <code>Reporting-Endpoints</code> HTTP response header and <code>ReportingObserver()</code> API send selected reports, such as Content Security Policy (CSP) violation reports or crash reports, to a nominated URL or callback function.
             </li>
           
             <li>
               <strong><a href="/web-features-explorer/features/reporting-csp-violations/">CSP violation reports</a></strong>:
-              CSP violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header or the <code>ReportingObserver</code> API when a page violates its content security policy.
+              CSP violation reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header or the <code>ReportingObserver</code> API when a page violates its content security policy.
             </li>
           
             <li>
@@ -1942,11 +1942,6 @@
               </li>
             
               <li>
-                <strong><a href="/web-features-explorer/features/sanitizer/">Sanitizer API</a></strong>:
-                The <code>Sanitizer</code> API customizes the sanitization of HTML parsed and inserted into the DOM in a way that can prevent cross-site scripting attacks. You can use it with DOM APIs that accept a sanitizer option, such as <code>parseHTML()</code> or <code>setHTML()</code>.
-              </li>
-            
-              <li>
                 <strong><a href="/web-features-explorer/features/scoped-custom-element-registries/">Scoped custom element registries</a></strong>:
                 The <code>CustomElementRegistry()</code> constructor creates a new custom element registry that's separate from the global <code>window.customElements</code> registry. Creating more than one registry is useful for multiple custom elements that have the same tag name to coexist.
               </li>
@@ -1968,7 +1963,7 @@
             
               <li>
                 <strong><a href="/web-features-explorer/features/document-isolation-policy/">Document-Isolation-Policy</a></strong>:
-                The <code>Document-Isolation-Policy</code> HTTP header makes a document cross-origin isolated, giving it access to APIs such as <code>SharedArrayBuffer</code>, without requiring the document or those it embeds to send <code>Cross-Origin-Opener-Policy</code> or <code>Cross-Origin-Embedder-Policy</code> headers.
+                The <code>Document-Isolation-Policy</code> HTTP response header makes a document cross-origin isolated, giving it access to APIs such as <code>SharedArrayBuffer</code>, without requiring the document or those it embeds to send <code>Cross-Origin-Opener-Policy</code> or <code>Cross-Origin-Embedder-Policy</code> headers.
               </li>
             
               <li>
@@ -1979,11 +1974,6 @@
               <li>
                 <strong><a href="/web-features-explorer/features/navigation-precommit-handlers/">Navigation precommit handlers</a></strong>:
                 The <code>precommitHandler</code> callback option to <code>NavigateEvent</code>'s <code>intercept()</code> method returns a promise that defers navigation until the promise resolves. You can use this to change the navigation's URL, state, and history before navigation occurs.
-              </li>
-            
-              <li>
-                <strong><a href="/web-features-explorer/features/sanitizer/">Sanitizer API</a></strong>:
-                The <code>Sanitizer</code> API customizes the sanitization of HTML parsed and inserted into the DOM in a way that can prevent cross-site scripting attacks. You can use it with DOM APIs that accept a sanitizer option, such as <code>parseHTML()</code> or <code>setHTML()</code>.
               </li>
             
               <li>
@@ -2014,11 +2004,6 @@
               <li>
                 <strong><a href="/web-features-explorer/features/navigation-precommit-handlers/">Navigation precommit handlers</a></strong>:
                 The <code>precommitHandler</code> callback option to <code>NavigateEvent</code>'s <code>intercept()</code> method returns a promise that defers navigation until the promise resolves. You can use this to change the navigation's URL, state, and history before navigation occurs.
-              </li>
-            
-              <li>
-                <strong><a href="/web-features-explorer/features/sanitizer/">Sanitizer API</a></strong>:
-                The <code>Sanitizer</code> API customizes the sanitization of HTML parsed and inserted into the DOM in a way that can prevent cross-site scripting attacks. You can use it with DOM APIs that accept a sanitizer option, such as <code>parseHTML()</code> or <code>setHTML()</code>.
               </li>
             
               <li>
@@ -2058,7 +2043,7 @@
             
               <li>
                 <strong><a href="/web-features-explorer/features/reporting-crashes/">Crash reporting</a></strong>:
-                Crash reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header when a user is unable to continue using the page because the browser or tab crashed.
+                Crash reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header when a user is unable to continue using the page because the browser or tab crashed.
               </li>
             
           </ul>
@@ -2088,7 +2073,7 @@
             
               <li>
                 <strong><a href="/web-features-explorer/features/reporting-crashes/">Crash reporting</a></strong>:
-                Crash reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> header when a user is unable to continue using the page because the browser or tab crashed.
+                Crash reporting sends a report to a URL nominated by the <code>Reporting-Endpoints</code> HTTP response header when a user is unable to continue using the page because the browser or tab crashed.
               </li>
             
           </ul>
