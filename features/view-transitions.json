@@ -28,8 +28,11 @@
   "css.selectors.view-transition",
   "css.selectors.view-transition-group",
   "css.selectors.view-transition-image-pair",
+  "css.selectors.view-transition-image-pair.inherits_animation_timing_properties",
   "css.selectors.view-transition-new",
-  "css.selectors.view-transition-old"
+  "css.selectors.view-transition-new.inherits_animation_timing_properties",
+  "css.selectors.view-transition-old",
+  "css.selectors.view-transition-old.inherits_animation_timing_properties"
  ],
  "description": "View transitions allow you to create animated visual transitions between different states of a document.",
  "description_html": "View transitions allow you to create animated visual transitions between different states of a document.",
@@ -280,13 +283,16 @@
     }
    },
    "api.Window.pageswap_event": {
-    "baseline": false,
+    "baseline": "low",
+    "baseline_low_date": "2026-12-08",
     "support": {
      "chrome": "124",
      "chrome_android": "124",
      "edge": "124",
      "firefox": "162",
-     "firefox_android": "162"
+     "firefox_android": "162",
+     "safari": "26.4",
+     "safari_ios": "26.4"
     }
    },
    "css.properties.view-transition-name": {
@@ -367,6 +373,19 @@
      "safari_ios": "18"
     }
    },
+   "css.selectors.view-transition-image-pair.inherits_animation_timing_properties": {
+    "baseline": "low",
+    "baseline_low_date": "2025-12-12",
+    "support": {
+     "chrome": "140",
+     "chrome_android": "140",
+     "edge": "140",
+     "firefox": "144",
+     "firefox_android": "144",
+     "safari": "26.2",
+     "safari_ios": "26.2"
+    }
+   },
    "css.selectors.view-transition-new": {
     "baseline": "low",
     "baseline_low_date": "2025-10-14",
@@ -380,6 +399,19 @@
      "safari_ios": "18"
     }
    },
+   "css.selectors.view-transition-new.inherits_animation_timing_properties": {
+    "baseline": "low",
+    "baseline_low_date": "2025-12-12",
+    "support": {
+     "chrome": "140",
+     "chrome_android": "140",
+     "edge": "140",
+     "firefox": "144",
+     "firefox_android": "144",
+     "safari": "26.2",
+     "safari_ios": "26.2"
+    }
+   },
    "css.selectors.view-transition-old": {
     "baseline": "low",
     "baseline_low_date": "2025-10-14",
@@ -391,6 +423,19 @@
      "firefox_android": "144",
      "safari": "18",
      "safari_ios": "18"
+    }
+   },
+   "css.selectors.view-transition-old.inherits_animation_timing_properties": {
+    "baseline": "low",
+    "baseline_low_date": "2025-12-12",
+    "support": {
+     "chrome": "140",
+     "chrome_android": "140",
+     "edge": "140",
+     "firefox": "144",
+     "firefox_android": "144",
+     "safari": "26.2",
+     "safari_ios": "26.2"
     }
    }
   },
@@ -502,7 +547,7 @@
   }
  ],
  "chromeUseCounters": {
-  "percentageOfPageLoad": 0.01341783,
+  "percentageOfPageLoad": 0.0137145,
   "url": "https://chromestatus.com/metrics/webfeature/timeline/popularity/2"
  },
  "interop": [
@@ -538,12 +583,6 @@
   ],
   "firefox": [
    "https://bugzil.la/1823896"
-  ],
-  "safari": [
-   "https://webkit.org/b/306447"
-  ],
-  "safari_ios": [
-   "https://webkit.org/b/306447"
   ]
  },
  "useCases": null,
